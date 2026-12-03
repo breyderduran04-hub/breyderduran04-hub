@@ -13,13 +13,13 @@
 
 <img src="https://raw.githubusercontent.com/breyderduran04-hub/breyderduran04-hub/main/cat.svg" align="right" width="280" alt="Gato pixel durmiendo" />
 
-¡Hola! Soy **Breyder Duran**, desarrollador web en formación con base en sistemas y redes. Me gusta entender cómo funcionan las cosas por dentro, tanto en el código como en la infraestructura que lo sostiene.
+¡Hola! Soy **Breyder Duran**, desarrollador web en formación.
 
-Estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en el **IES Infanta Elena** y soy **Técnico en Sistemas Microinformáticos y Redes (SMR)**.
+Estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en el **IES Infanta Elena** y terminado el grado de **Sistemas Microinformáticos y Redes (SMR)**.
 
 Disfruto del desarrollo web **full-stack**, la optimización **SEO**, la administración de sistemas y de montar proyectos propios para probar ideas.
 
-Aquí iré compartiendo lo que aprendo, mis proyectos y mis experimentos.
+Aquí iré compartiendo proyectos personales y de estudio.
 
 <br clear="right">
 
