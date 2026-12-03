@@ -5,7 +5,7 @@
 
 <!-- ============ TEXTO TIPO MAQUINA DE ESCRIBIR ============ -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&height=50&lines=Bienvenido+al+GitHub+de+Breyder;Estudiante+de+Desarrollo+de+Aplicaciones+Web;T%C3%A9cnico+en+Sistemas+Microinform%C3%A1ticos+y+Redes;Buscando+Pr%C3%A1cticas+Curriculares+FCT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&height=50&lines=Bienvenido+al+GitHub+de+Breyder;Desarrollo+de+Aplicaciones+Web;Sistemas+y+Redes;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 </div>
 
 <!-- ============ SOBRE MI ============ -->
@@ -13,13 +13,13 @@
 
 <img src="https://raw.githubusercontent.com/breyderduran04-hub/breyderduran04-hub/main/cat.svg" align="right" width="280" alt="Gato pixel durmiendo" />
 
-Soy **Breyder Duran**, estudiante de desarrollo web con base técnica en sistemas y redes. Me gusta aprender tecnologías nuevas y aplicarlas en proyectos reales.
+¡Hola! Soy **Breyder Duran**, desarrollador web en formación con base en sistemas y redes. Me gusta entender cómo funcionan las cosas por dentro, tanto en el código como en la infraestructura que lo sostiene.
 
-Actualmente estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en el **IES Infanta Elena**, y soy **Técnico en Sistemas Microinformáticos y Redes (SMR)** con experiencia previa en entorno empresarial.
+Estudio el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** en el **IES Infanta Elena** y soy **Técnico en Sistemas Microinformáticos y Redes (SMR)**.
 
-Me enfoco en desarrollo web **full-stack**, optimización **SEO** y administración de sistemas.
+Disfruto del desarrollo web **full-stack**, la optimización **SEO**, la administración de sistemas y de montar proyectos propios para probar ideas.
 
-Mi objetivo es simple: realizar mis **prácticas curriculares (FCT)** aportando compromiso, orden y aprendizaje rápido a un equipo de desarrollo.
+Aquí iré compartiendo lo que aprendo, mis proyectos y mis experimentos.
 
 <br clear="right">
 
@@ -45,22 +45,22 @@ Mi objetivo es simple: realizar mis **prácticas curriculares (FCT)** aportando 
   <img src="https://skillicons.dev/icons?i=java,js,php,py,html,css,linux,windows,git,github&theme=dark&perline=5" alt="Tecnologías" />
 </p>
 
-<!-- ============ LO QUE BUSCO ============ -->
-<h2 align="center">Lo que busco</h2>
+<!-- ============ LO QUE ME MUEVE ============ -->
+<h2 align="center">Lo que me mueve</h2>
 
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <h4>Prácticas (FCT)</h4>
-      Un equipo de desarrollo donde aportar y seguir creciendo
+      <h4>Desarrollo web</h4>
+      Proyectos full-stack, del front al back
     </td>
     <td align="center" width="33%">
-      <h4>Full-stack</h4>
-      Proyectos de desarrollo web, front y back
+      <h4>Sistemas y redes</h4>
+      Linux, servidores y administración
     </td>
     <td align="center" width="33%">
-      <h4>Aprender rápido</h4>
-      Compromiso, orden y ganas de mejorar cada día
+      <h4>Aprender y crear</h4>
+      Curiosidad, orden y ganas de mejorar cada día
     </td>
   </tr>
 </table>
@@ -87,7 +87,7 @@ Mi objetivo es simple: realizar mis **prácticas curriculares (FCT)** aportando 
 
 <!-- ============ DESPEDIDA ============ -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=8B949E&center=true&vCenter=true&width=500&height=40&lines=Gracias+por+visitar+mi+perfil;Hablemos+si+tienes+una+oportunidad" alt="Despedida" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=8B949E&center=true&vCenter=true&width=500&height=40&lines=Gracias+por+visitar+mi+perfil;Hablemos+si+te+apetece+colaborar" alt="Despedida" />
 </div>
 
 <div align="center">
